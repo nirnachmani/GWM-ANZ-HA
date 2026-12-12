@@ -3,7 +3,7 @@
 
 > **Beta / unsupported:** This is an unofficial beta integration, supplied as-is and without support.
 >
-> **Tested vehicle:** This was built for and tested only on a **GWM Tank 500 PHEV** using the Australia/New Zealand backend. It will likely need code changes for other GWM models, regions, or app/backend versions.
+> **Tested vehicles:** This was built for and tested on a **GWM Tank 500 PHEV** using the Australia/New Zealand backend. Status codes have also been checked on one **GWM Cannon Alpha Ultra PHEV** (see [Supported Vehicles](#supported-vehicles)). It will likely need code changes for other GWM models, regions, or app/backend versions.
 
 Control and monitor a GWM ANZ vehicle from Home Assistant. The integration talks directly to the GWM Australia/New Zealand cloud using the same style of account login, status polling, and remote-command APIs used by the official GWM app.
 
@@ -13,8 +13,8 @@ Remote commands affect a real vehicle. Test every command while the vehicle is p
 
 Entities currently provided include:
 
-- Sensors: battery SOC, electric range, fuel range, remaining fuel, odometer, charging status, remaining charging time, charge mode, tyre pressures, tyre temperatures, command status, update/acquisition timestamps, and last refresh time.
-- Binary sensors: charging active, charge plug connected, lock open, A/C active, window open states, air circulation, front/rear demisting, and other live vehicle states where available.
+- Sensors: battery SOC, electric range, fuel range, remaining fuel, odometer, charging status, remaining charging time, charge mode, tyre pressures, tyre temperatures, sunroof position, command status, update/acquisition timestamps, and last refresh time.
+- Binary sensors: charging active, charge plug connected, lock open, A/C active, windows, doors, tailgate, tailgate door, and hybrid system active.
 - Device tracker: vehicle GPS location when returned by the GWM cloud.
 - Climate: remote A/C on/off.
 - Numbers: A/C target temperature, A/C run time, front/rear demist duration, seat levels, seat climate time, steering wheel heat time, and remote start time.
@@ -24,6 +24,22 @@ Entities currently provided include:
 - Buttons: close windows and close sunroof.
 
 The integration also exposes a command status sensor because GWM remote commands are slow: the cloud accepts a command first, then the vehicle result is polled until it completes, fails, or times out.
+
+### Which sensors appear
+
+Battery, command status and the three time sensors are always created. Every other sensor and binary sensor is added when the GWM cloud first returns a value for it, at setup or in a later poll. Once added it stays, also through a response that lacks the value and through a restart. While the vehicle does not report a value, or reports one that is not understood yet, the state is **unknown**.
+
+A few notes on reading them:
+
+- The state is the vehicle's last upload, however old. **Acquisition time** says when that was.
+- **AC active** shows a flag that was also on in every powered state tested on a Cannon Alpha, so it does not prove that the air conditioning is running.
+- **Hybrid system active** is on while the vehicle is ready to drive or remotely started. It does not say that the petrol engine is turning. It only ever shows what the vehicle reported.
+- After a command, **Start vehicle**, **Charging active**, **AC active** and some other controls can show the request for a while, even if the vehicle has reported nothing.
+- Windows, lock and hybrid system show a state only for confirmed values. If one of yours stays unknown while the vehicle is reporting, please open an issue with the diagnostics download.
+
+### Upgrading from 0.1.3 or earlier
+
+All existing entities, names and settings are kept, including sensors your vehicle has never reported. Disable the ones you do not want. If a window, lock or engine state now shows unknown where it used to show open, unlocked or off, the vehicle reports nothing for it or a value that is not confirmed yet; check automations that rely on it.
 
 ## Installation
 
@@ -123,13 +139,20 @@ The **Charging status** sensor may report:
 
 ## Supported Vehicles
 
-This integration is currently only known to work with the **GWM Tank 500 PHEV** on the Australia/New Zealand backend. Other GWM vehicles may expose different status codes, different command payloads, different capabilities, or different authentication behaviour.
+| Vehicle | What was checked |
+| --- | --- |
+| GWM Tank 500 PHEV | The integration as a whole, up to 0.1.3. The door, tailgate and sunroof codes have not been confirmed on it. |
+| GWM Cannon Alpha Ultra PHEV | Status codes on one vehicle: doors, tailgate, tailgate door, sunroof, lock and hybrid system. It reports no charge plug, charging status, remaining charging time or charge mode. |
+
+Both use the Australia/New Zealand backend. Other GWM vehicles may expose different status codes, different command payloads, different capabilities, or different authentication behaviour.
 
 Regional GWM services and vehicle firmware can differ. If you try this on another model, assume it will need modification and validate read-only sensors before attempting remote commands.
 
 ## Privacy And Safety
 
 Your GWM credentials, tokens, and optional remote command PIN are stored by Home Assistant as part of this integration's config entry. Protect your Home Assistant instance and backups accordingly.
+
+The diagnostics download contains decoded status values and upload times, which show when the vehicle was in use. It leaves out your account, the vehicle's identifiers and its location. Read it before you share it. Do **not** post debug logs or the attributes of the battery sensor: they contain vehicle identifiers, and the logs also contain the location.
 
 Remote commands can affect the real vehicle, including climate, charging, locks, demisting, windows/sunroof, seats, heated steering wheel, and vehicle start. Use them carefully.
 

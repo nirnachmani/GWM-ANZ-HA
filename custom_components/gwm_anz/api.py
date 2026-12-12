@@ -16,6 +16,16 @@ from urllib.parse import quote, urlencode, urlsplit, urlunsplit, parse_qsl
 
 import aiohttp
 
+from .status_codes import (
+    CHARGING_CODE,
+    HYBRID_STATE_FIELD,
+    PLUG_CODE,
+    SEAT_CODES,
+    STATUS_CODES,
+    TOP_LEVEL_FIELDS,
+    is_no_value,
+)
+
 _LOGGER = logging.getLogger(__name__)
 
 APP_KEY = "6794772965"
@@ -574,56 +584,23 @@ class GwmAnzClient:
 
 
 def _item_map(status: dict[str, Any]) -> dict[str, dict[str, Any]]:
-    return {str(i.get("code")): i for i in status.get("items") or [] if i.get("code") is not None}
+    """Return the status entries by code, skipping malformed entries."""
+    entries = status.get("items")
+    if not isinstance(entries, list):
+        return {}
+    return {str(i.get("code")): i for i in entries if isinstance(i, dict) and i.get("code") is not None}
 
 def _val(items: dict[str, dict[str,Any]], code: str) -> Any:
     item = items.get(code) or {}
     return item.get("value")
 
-def _num(items: dict[str, dict[str,Any]], code: str) -> float | None:
-    v = _val(items, code)
-    try:
-        return float(v) if v not in (None, "") else None
-    except (TypeError, ValueError):
-        return None
-
-def _bool01(items: dict[str,dict[str,Any]], code: str) -> bool | None:
-    v = str(_val(items, code)) if _val(items, code) is not None else None
-    return True if v == "1" else False if v == "0" else None
-
-# Seat/steering-wheel live state codes (getLastStatus / MQTT dde-status). These
-# carry the ACTUAL current state: "0" = off, level (1-9) = on. They are the same
-# codes in both stores (confirmed identical), and are NOT the staged config
-# (leftFrontSeat etc.), which holds the remembered *preset* level.
-_SEAT_STATE_CODES = (
-    "2220001", "2220002",  # front seat HEAT (right/left, RHD-swapped)
-    "2220003", "2220004",  # front seat VENT
-    "2424001", "2424002",  # rear seat HEAT
-    "2220018", "2220021",  # rear seat VENT
-)
-_STEERING_WHEEL_STATE_CODE = "2060016"
-
-def _nonzero_bool(items: dict[str,dict[str,Any]], code: str) -> bool | None:
-    """Return True/False/None from a status value where non-zero means on.
-
-    Values may be numeric or strings; invalid markers ("-", "--", "- -", empty)
-    mean off (mirrors the app's ``checkValueZero``). ``None`` means the code is
-    absent from the payload (state unknown).
-    """
-    v = _val(items, code)
-    if v is None:
-        return None
-    s = str(v).strip()
-    if s in ("", "0", "-", "--", "- -", "off", "false", "null", "None"):
-        return False
-    try:
-        return float(s) != 0
-    except (TypeError, ValueError):
-        return None
+def _reading(items: dict[str, dict[str,Any]], code: str) -> Any:
+    """Return a status value decoded by the shared registry."""
+    return STATUS_CODES[code].decode(_val(items, code))
 
 def _seat_active(items: dict[str,dict[str,Any]]) -> bool | None:
     """True if any seat heat/vent status code is on, False if all are off."""
-    vals = [_nonzero_bool(items, c) for c in _SEAT_STATE_CODES]
+    vals = [_reading(items, c) for c in SEAT_CODES]
     if any(v is True for v in vals):
         return True
     if all(v is False for v in vals):
@@ -640,8 +617,8 @@ def _temperature_value(value: Any) -> float | None:
     return num / 10.0 if abs(num) > 80 else num
 
 def _charging_status(items: dict[str,dict[str,Any]]) -> str | None:
-    charge = str(_val(items, "2041142")) if _val(items,"2041142") is not None else None
-    plugged = _bool01(items, "2042082")
+    charge = str(_val(items, CHARGING_CODE)) if _val(items, CHARGING_CODE) is not None else None
+    plugged = _reading(items, PLUG_CODE)
     if charge == "0" and plugged is False: return "disconnected"
     if charge == "0" and plugged is True: return "connected"
     return {"1":"charging", "2":"awaiting_charging", "3":"awaiting_charging", "5":"waiting_for_power", "6":"error"}.get(charge)
@@ -667,30 +644,16 @@ def _config_minutes(config: dict[str, Any], key: str) -> int | None:
 
 def map_snapshot(vehicle: dict[str,Any], status: dict[str,Any], basics: dict[str,Any], capabilities: Any, encrypted_vin: str, plain_vin: str | None) -> dict[str,Any]:
     items = _item_map(status)
+    sources = {code: _val(items, code) for code in STATUS_CODES} | {field: status.get(field) for field in TOP_LEVEL_FIELDS}
     values = {
-        "soc": _num(items,"2013021"), "range_km": _num(items,"2011501"), "fuel_range_km": _num(items,"2011007"), "fuel_amount_l": _num(items,"2017002"), "remaining_charging_time_min": _num(items,"2013022"), "charge_mode": str(_val(items,"2013023")) if _val(items,"2013023") is not None else None,
-        "charging_status": _charging_status(items), "charging_active": str(_val(items,"2041142")) == "1" if _val(items,"2041142") is not None else None,
-        "charge_plug_connected": _bool01(items,"2042082"), "odometer_km": _num(items,"2103010"),
-        "tire_pressure_front_left_kpa": _num(items,"2101001"), "tire_pressure_front_right_kpa": _num(items,"2101002"), "tire_pressure_rear_left_kpa": _num(items,"2101003"), "tire_pressure_rear_right_kpa": _num(items,"2101004"),
-        "tire_temperature_front_left_c": _num(items,"2101005"), "tire_temperature_front_right_c": _num(items,"2101006"), "tire_temperature_rear_left_c": _num(items,"2101007"), "tire_temperature_rear_right_c": _num(items,"2101008"),
-        "ac_active": _bool01(items,"2202001"), "locked": (str(_val(items,"2208001")) == "0") if _val(items,"2208001") is not None else None,
-        "window_front_left_open": (str(_val(items,"2210001")) != "1") if _val(items,"2210001") is not None else None,
-        "window_front_right_open": (str(_val(items,"2210002")) != "1") if _val(items,"2210002") is not None else None,
-        "window_rear_left_open": (str(_val(items,"2210003")) != "1") if _val(items,"2210003") is not None else None,
-        "window_rear_right_open": (str(_val(items,"2210004")) != "1") if _val(items,"2210004") is not None else None,
-        # Air circulation ("chairClear" 车净化, command 0x11): "1"=on, "0"=off.
-        "circulation_active": _bool01(items, "2078020"),
-        # Front/rear demisting live state (getLastStatus): "1"=on, "0"=off.
-        "front_defrost_active": _bool01(items, "2222001"),
-        "rear_defrost_active": _bool01(items, "2210032"),
-        # Remote engine start state (hybrid engine status).
-        "engine_running": str(status.get("hyEngSts")) == "1" if status.get("hyEngSts") is not None else None,
-        # Seat climate + heated steering wheel live state (getLastStatus == MQTT).
-        # These are the ACTUAL current state (level 1-9 = on), NOT the staged
-        # config preset (leftFrontSeat etc.), which stays non-zero while off.
-        "seat_active": _seat_active(items),
-        "steering_wheel_active": _nonzero_bool(items, _STEERING_WHEEL_STATE_CODE),
+        key: source.decode(sources[name])
+        for name, source in (STATUS_CODES | TOP_LEVEL_FIELDS).items()
+        for key in source.keys
     }
+    # Readings made from more than one source.
+    values["charging_status"] = _charging_status(items)
+    values["seat_active"] = _seat_active(items)
+    hybrid_state = status.get(HYBRID_STATE_FIELD)
     config = basics.get("config") or basics.get("Config") or {}
     name = vehicle.get("appShowSeriesName") or vehicle.get("vehicleNick") or vehicle.get("modelName") or "GWM ANZ"
     return {
@@ -723,4 +686,9 @@ def map_snapshot(vehicle: dict[str,Any], status: dict[str,Any], basics: dict[str
             "engine_time_minutes": _config_minutes(config, "engineStatusTime"),
         },
         "raw_items": {k: {"value": str(v.get("value")), "unit": v.get("unit")} for k,v in items.items()}, "raw_vehicle": vehicle,
+        # Sources this response really contained. Entity discovery reads this and
+        # not ``values``, which a command can overwrite with a requested state.
+        "observed_sources": sorted(name for name, value in sources.items() if not is_no_value(value)),
+        # Undecoded, so that diagnostics can show a value nobody has explained yet.
+        "raw_hybrid_state": None if hybrid_state is None else str(hybrid_state),
     }

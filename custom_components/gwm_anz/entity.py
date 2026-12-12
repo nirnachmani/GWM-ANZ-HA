@@ -4,12 +4,17 @@ from __future__ import annotations
 from collections.abc import Callable, Iterable
 from typing import Any
 
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 from homeassistant.exceptions import HomeAssistantError
 
 from .api import GwmAnzApiError, GwmAnzAuthError
 from .const import DOMAIN
+from .status_codes import ENTITY_SOURCES
+
+# Created for every vehicle. ``soc`` is here because it carries ``raw_items``.
+ALWAYS_CREATED = frozenset({"soc", "command_status", "update_time", "acquisition_time", "last_refresh"})
 
 
 def vehicle_value(vehicle: dict[str, Any] | None, key: str) -> Any:
@@ -83,6 +88,54 @@ def setup_vehicle_entities(
                 continue
             known.add(vin)
             entities.extend(factory(vehicle))
+        if entities:
+            async_add_entities(entities)
+
+    add()
+    entry.async_on_unload(coordinator.async_add_listener(add))
+
+
+def setup_telemetry_entities(
+    hass,
+    entry,
+    async_add_entities,
+    platform: str,
+    descriptions: Iterable[Any],
+    entity_class: Callable[..., GwmAnzEntity],
+) -> None:
+    """Add telemetry entities for the sources each vehicle reports.
+
+    An entity is added once its source has been reported, now or in a later
+    poll. An entity that is already in the entity registry is added in any case,
+    so it survives an incomplete response, a reload and a restart.
+    """
+    coordinator = entry.runtime_data.coordinator
+    registry = er.async_get(hass)
+    offered: set[str] = set()
+
+    def registered(unique_id: str) -> bool:
+        entity_id = registry.async_get_entity_id(platform, DOMAIN, unique_id)
+        known = registry.async_get(entity_id) if entity_id else None
+        return known is not None and known.config_entry_id == entry.entry_id
+
+    def add() -> None:
+        entities: list[GwmAnzEntity] = []
+        for vehicle in coordinator.vehicles:
+            vin = vehicle.get("vin")
+            if not vin:
+                continue
+            observed = vehicle.get("observed_sources") or ()
+            for description in descriptions:
+                unique_id = f"{vin}_{description.key}"
+                if unique_id in offered:
+                    continue
+                if (
+                    description.key in ALWAYS_CREATED
+                    or ENTITY_SOURCES[description.key] in observed
+                    or registered(unique_id)
+                ):
+                    offered.add(unique_id)
+                    entities.append(entity_class(coordinator, vin, description))
         if entities:
             async_add_entities(entities)
 
