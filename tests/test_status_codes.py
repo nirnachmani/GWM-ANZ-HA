@@ -150,6 +150,26 @@ def test_charging_active():
         assert value("charging_active", "2041142", raw) is None
 
 
+@pytest.mark.parametrize(
+    ("model_id", "raw", "expected"),
+    [
+        (23853, "4", False),
+        ("23853", 4, False),
+        (23853, "7", None),
+        (23840, "4", None),  # Cannon Alpha
+        (None, "4", None),  # No explicit model ID, even if the request uses a fallback.
+    ],
+)
+def test_charging_code_4_preserves_legacy_state_only_for_tank(model_id, raw, expected):
+    vehicle = {key: value for key, value in VEHICLE.items() if key != "modelId"}
+    if model_id is not None:
+        vehicle["modelId"] = model_id
+    response = status("tank_synthetic_status", {"2041142": raw, "2042082": "0", "2013022": "--"})
+    values = map_snapshot(vehicle, response, BASICS, CAPABILITIES, VIN, PLAIN_VIN)["values"]
+    assert values["charging_active"] is expected
+    assert values["charging_status"] is None
+
+
 def test_charge_mode():
     assert value("charge_mode", "2013023", "1") == "1"
     assert value("charge_mode", "2013023", 2) == "2"

@@ -37,6 +37,7 @@ H5_BASE = "https://aus-h5-gateway.gwmcloud.com/app-api/api/v1.0/"
 # reference client routes app/H5 calls through aus-h5-gateway, which accepts
 # HTTP/1.1 for the same signed /app-api/api/v1.0 paths.
 APP_BASE = H5_BASE
+_TANK_500_PHEV_MODEL_ID = "23853"
 
 class GwmAnzApiError(Exception):
     def __init__(self, message: str, code: str | None = None) -> None:
@@ -273,7 +274,7 @@ class GwmAnzClient:
                 continue
             model_id = vehicle.get("modelId") or vehicle.get("modelCode") or vehicle.get("vModelId")
             if not model_id and len(vehicles) == 1:
-                model_id = "23853"  # observed TANK 500 PHEV ANZ app traffic
+                model_id = _TANK_500_PHEV_MODEL_ID  # observed TANK 500 PHEV ANZ app traffic
             status = await self.async_get_status(encrypted_vin, model_id)
             try:
                 basics = await self.async_get_basics(encrypted_vin)
@@ -650,6 +651,11 @@ def map_snapshot(vehicle: dict[str,Any], status: dict[str,Any], basics: dict[str
         for name, source in (STATUS_CODES | TOP_LEVEL_FIELDS).items()
         for key in source.keys
     }
+    # Preserve the 0.1.3 binary reading for a value observed on the Tank.
+    # Use the reported model ID, not the fallback used to request status.
+    # The enum's meaning is still unknown, so leave charging_status unchanged.
+    if str(vehicle.get("modelId")) == _TANK_500_PHEV_MODEL_ID and str(sources[CHARGING_CODE]) == "4":
+        values["charging_active"] = False
     # Readings made from more than one source.
     values["charging_status"] = _charging_status(items)
     values["seat_active"] = _seat_active(items)
