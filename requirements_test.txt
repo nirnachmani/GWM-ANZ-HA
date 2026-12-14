@@ -1,0 +1,2 @@
+# Brings the matching Home Assistant and pytest. Needs Linux and Python 3.14.
+pytest-homeassistant-custom-component==0.13.375

@@ -130,6 +130,14 @@
       },
       "tire_temperature_rear_right": {
         "name": "Rear right tire temperature"
+      },
+      "sunroof_position": {
+        "name": "Sunroof",
+        "state": {
+          "closed": "Closed",
+          "tilted": "Tilted",
+          "open": "Open"
+        }
       }
     },
     "binary_sensor": {
@@ -156,6 +164,27 @@
       },
       "window_rear_right_open": {
         "name": "Rear right window"
+      },
+      "door_driver_open": {
+        "name": "Driver door"
+      },
+      "door_front_passenger_open": {
+        "name": "Front passenger door"
+      },
+      "door_rear_left_open": {
+        "name": "Rear left door"
+      },
+      "door_rear_right_open": {
+        "name": "Rear right door"
+      },
+      "tailgate_open": {
+        "name": "Tailgate"
+      },
+      "tailgate_door_open": {
+        "name": "Tailgate door"
+      },
+      "hybrid_system_active": {
+        "name": "Hybrid system active"
       }
     },
     "lock": {

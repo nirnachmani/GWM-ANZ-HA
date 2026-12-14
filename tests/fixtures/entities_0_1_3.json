@@ -1,0 +1,964 @@
+{
+ "binary_sensor TESTENCRYPTEDVIN0001_ac_active": {
+  "entity_id": "binary_sensor.test_vehicle_ac_active",
+  "name": "AC active",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_charge_plug_connected": {
+  "entity_id": "binary_sensor.test_vehicle_charge_plug_connected",
+  "name": "Charge plug connected",
+  "device_class": "plug",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_charging_active": {
+  "entity_id": "binary_sensor.test_vehicle_charging_active",
+  "name": "Charging active",
+  "device_class": "battery_charging",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_lock_open": {
+  "entity_id": "binary_sensor.test_vehicle_lock_open",
+  "name": "Lock open",
+  "device_class": "lock",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_window_front_left_open": {
+  "entity_id": "binary_sensor.test_vehicle_front_left_window",
+  "name": "Front left window",
+  "device_class": "window",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_window_front_right_open": {
+  "entity_id": "binary_sensor.test_vehicle_front_right_window",
+  "name": "Front right window",
+  "device_class": "window",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_window_rear_left_open": {
+  "entity_id": "binary_sensor.test_vehicle_rear_left_window",
+  "name": "Rear left window",
+  "device_class": "window",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "binary_sensor TESTENCRYPTEDVIN0001_window_rear_right_open": {
+  "entity_id": "binary_sensor.test_vehicle_rear_right_window",
+  "name": "Rear right window",
+  "device_class": "window",
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "button TESTENCRYPTEDVIN0001_close_sunroof": {
+  "entity_id": "button.test_vehicle_close_sunroof",
+  "name": "Close sunroof",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "button TESTENCRYPTEDVIN0001_close_windows": {
+  "entity_id": "button.test_vehicle_close_windows",
+  "name": "Close windows",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "climate TESTENCRYPTEDVIN0001_climate": {
+  "entity_id": "climate.test_vehicle_climate",
+  "name": "Climate",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "hvac_modes": [
+    "off",
+    "auto"
+   ],
+   "min_temp": 7,
+   "max_temp": 35
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "current_temperature",
+   "friendly_name",
+   "hvac_action",
+   "hvac_modes",
+   "max_temp",
+   "min_temp",
+   "supported_features"
+  ]
+ },
+ "device_tracker TESTENCRYPTEDVIN0001_location": {
+  "entity_id": "device_tracker.test_vehicle_location",
+  "name": "Location",
+  "device_class": null,
+  "unit": null,
+  "category": "diagnostic",
+  "capabilities": {
+   "tracking_type": "position"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "not_home",
+  "attributes": [
+   "friendly_name",
+   "gps_accuracy",
+   "in_zones",
+   "latitude",
+   "longitude",
+   "source_type",
+   "tracking_type"
+  ]
+ },
+ "lock TESTENCRYPTEDVIN0001_door_lock": {
+  "entity_id": "lock.test_vehicle_door_lock",
+  "name": "Door lock",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "locked",
+  "attributes": [
+   "friendly_name",
+   "supported_features"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_ac_temperature": {
+  "entity_id": "number.test_vehicle_a_c_temperature",
+  "name": "A/C temperature",
+  "device_class": "temperature",
+  "unit": "\u00b0C",
+  "category": null,
+  "capabilities": {
+   "min": 16,
+   "max": 32,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "22.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_front_defrost_minutes": {
+  "entity_id": "number.test_vehicle_front_demisting_duration",
+  "name": "Front demisting duration",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "min": 1,
+   "max": 60,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_front_left": {
+  "entity_id": "number.test_vehicle_front_left_seat_level",
+  "name": "Front left seat level",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "min": 0,
+   "max": 9,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "2.0",
+  "attributes": [
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_front_right": {
+  "entity_id": "number.test_vehicle_front_right_seat_level",
+  "name": "Front right seat level",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "min": 0,
+   "max": 9,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_operation_time": {
+  "entity_id": "number.test_vehicle_climate_operation_time",
+  "name": "Climate operation time",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "min": 5,
+   "max": 30,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "15",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_rear_defrost_minutes": {
+  "entity_id": "number.test_vehicle_rear_demisting_duration",
+  "name": "Rear demisting duration",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "min": 1,
+   "max": 60,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_rear_left": {
+  "entity_id": "number.test_vehicle_rear_left_seat_level",
+  "name": "Rear left seat level",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "min": 0,
+   "max": 9,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_rear_right": {
+  "entity_id": "number.test_vehicle_rear_right_seat_level",
+  "name": "Rear right seat level",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "min": 0,
+   "max": 9,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_seat_minutes": {
+  "entity_id": "number.test_vehicle_seat_climate_time",
+  "name": "Seat climate time",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "min": 1,
+   "max": 60,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "5",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_start_vehicle_minutes": {
+  "entity_id": "number.test_vehicle_start_vehicle_time",
+  "name": "Start vehicle time",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "min": 1,
+   "max": 60,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "10",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "number TESTENCRYPTEDVIN0001_steering_wheel_minutes": {
+  "entity_id": "number.test_vehicle_steering_wheel_time",
+  "name": "Steering wheel time",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "min": 1,
+   "max": 60,
+   "step": 1,
+   "mode": "slider"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "max",
+   "min",
+   "mode",
+   "step",
+   "unit_of_measurement"
+  ]
+ },
+ "select TESTENCRYPTEDVIN0001_seat_mode": {
+  "entity_id": "select.test_vehicle_seat_climate_mode",
+  "name": "Seat climate mode",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "options": [
+    "heat",
+    "ventilation"
+   ]
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "heat",
+  "attributes": [
+   "friendly_name",
+   "options"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_acquisition_time": {
+  "entity_id": "sensor.test_vehicle_acquisition_time",
+  "name": "Acquisition time",
+  "device_class": "timestamp",
+  "unit": null,
+  "category": "diagnostic",
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "2026-09-21T14:13:20+00:00",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_charge_mode": {
+  "entity_id": "sensor.test_vehicle_charge_mode",
+  "name": "Charge mode",
+  "device_class": null,
+  "unit": null,
+  "category": "diagnostic",
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "1",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_charging_status": {
+  "entity_id": "sensor.test_vehicle_charging_status",
+  "name": "Charging status",
+  "device_class": "enum",
+  "unit": null,
+  "category": null,
+  "capabilities": {
+   "options": [
+    "disconnected",
+    "connected",
+    "charging",
+    "awaiting_charging",
+    "waiting_for_power",
+    "error"
+   ]
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "disconnected",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "options"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_command_status": {
+  "entity_id": "sensor.test_vehicle_command_status",
+  "name": "Command status",
+  "device_class": null,
+  "unit": null,
+  "category": "diagnostic",
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "unknown",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_fuel_amount_l": {
+  "entity_id": "sensor.test_vehicle_remaining_fuel",
+  "name": "Remaining fuel",
+  "device_class": "volume_storage",
+  "unit": "L",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "60.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_fuel_range_km": {
+  "entity_id": "sensor.test_vehicle_fuel_range",
+  "name": "Fuel range",
+  "device_class": "distance",
+  "unit": "km",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "800.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_last_refresh": {
+  "entity_id": "sensor.test_vehicle_last_refresh",
+  "name": "Last refresh",
+  "device_class": "timestamp",
+  "unit": null,
+  "category": "diagnostic",
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": null,
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_odometer_km": {
+  "entity_id": "sensor.test_vehicle_odometer",
+  "name": "Odometer",
+  "device_class": "distance",
+  "unit": "km",
+  "category": null,
+  "capabilities": {
+   "state_class": "total_increasing"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "10000.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_range_km": {
+  "entity_id": "sensor.test_vehicle_range",
+  "name": "Range",
+  "device_class": "distance",
+  "unit": "km",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "100.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_remaining_charging_time_min": {
+  "entity_id": "sensor.test_vehicle_remaining_charging_time",
+  "name": "Remaining charging time",
+  "device_class": "duration",
+  "unit": "min",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "0.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_soc": {
+  "entity_id": "sensor.test_vehicle_battery",
+  "name": "Battery",
+  "device_class": "battery",
+  "unit": "%",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "80.0",
+  "attributes": [
+   "device_class",
+   "encrypted_vin",
+   "friendly_name",
+   "raw_items",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_pressure_front_left_kpa": {
+  "entity_id": "sensor.test_vehicle_front_left_tire_pressure",
+  "name": "Front left tire pressure",
+  "device_class": "pressure",
+  "unit": "kPa",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "240.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_pressure_front_right_kpa": {
+  "entity_id": "sensor.test_vehicle_front_right_tire_pressure",
+  "name": "Front right tire pressure",
+  "device_class": "pressure",
+  "unit": "kPa",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "241.5",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_pressure_rear_left_kpa": {
+  "entity_id": "sensor.test_vehicle_rear_left_tire_pressure",
+  "name": "Rear left tire pressure",
+  "device_class": "pressure",
+  "unit": "kPa",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "242.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_pressure_rear_right_kpa": {
+  "entity_id": "sensor.test_vehicle_rear_right_tire_pressure",
+  "name": "Rear right tire pressure",
+  "device_class": "pressure",
+  "unit": "kPa",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "243.25",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_temperature_front_left_c": {
+  "entity_id": "sensor.test_vehicle_front_left_tire_temperature",
+  "name": "Front left tire temperature",
+  "device_class": "temperature",
+  "unit": "\u00b0C",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "25.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_temperature_front_right_c": {
+  "entity_id": "sensor.test_vehicle_front_right_tire_temperature",
+  "name": "Front right tire temperature",
+  "device_class": "temperature",
+  "unit": "\u00b0C",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "26.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_temperature_rear_left_c": {
+  "entity_id": "sensor.test_vehicle_rear_left_tire_temperature",
+  "name": "Rear left tire temperature",
+  "device_class": "temperature",
+  "unit": "\u00b0C",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "27.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_tire_temperature_rear_right_c": {
+  "entity_id": "sensor.test_vehicle_rear_right_tire_temperature",
+  "name": "Rear right tire temperature",
+  "device_class": "temperature",
+  "unit": "\u00b0C",
+  "category": null,
+  "capabilities": {
+   "state_class": "measurement"
+  },
+  "features": 0,
+  "disabled": null,
+  "state": "28.0",
+  "attributes": [
+   "device_class",
+   "friendly_name",
+   "state_class",
+   "unit_of_measurement"
+  ]
+ },
+ "sensor TESTENCRYPTEDVIN0001_update_time": {
+  "entity_id": "sensor.test_vehicle_update_time",
+  "name": "Update time",
+  "device_class": "timestamp",
+  "unit": null,
+  "category": "diagnostic",
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "2026-09-21T14:13:25+00:00",
+  "attributes": [
+   "device_class",
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_air_circulation": {
+  "entity_id": "switch.test_vehicle_air_circulation",
+  "name": "Air circulation",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_charging": {
+  "entity_id": "switch.test_vehicle_charging",
+  "name": "Charging",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "unavailable",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_front_defrost": {
+  "entity_id": "switch.test_vehicle_front_demisting",
+  "name": "Front demisting",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_rear_defrost": {
+  "entity_id": "switch.test_vehicle_rear_demisting",
+  "name": "Rear demisting",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_seat": {
+  "entity_id": "switch.test_vehicle_seat_climate",
+  "name": "Seat climate",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_start_vehicle": {
+  "entity_id": "switch.test_vehicle_start_vehicle",
+  "name": "Start vehicle",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ },
+ "switch TESTENCRYPTEDVIN0001_steering_wheel": {
+  "entity_id": "switch.test_vehicle_heated_steering_wheel",
+  "name": "Heated steering wheel",
+  "device_class": null,
+  "unit": null,
+  "category": null,
+  "capabilities": null,
+  "features": 0,
+  "disabled": null,
+  "state": "off",
+  "attributes": [
+   "friendly_name"
+  ]
+ }
+}

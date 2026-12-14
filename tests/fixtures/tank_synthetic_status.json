@@ -1,0 +1,186 @@
+{
+ "_note": "SYNTHETIC. The 35 codes version 0.1.3 read, with plausible values. Not a capture from a Tank; it only protects the existing decoding.",
+ "hyEngSts": "0",
+ "acquisitionTime": 1790000000000,
+ "updateTime": 1790000005000,
+ "latitude": "-12.345678",
+ "longitude": "123.456789",
+ "deviceId": "TESTDEVICE0001",
+ "items": [
+  {
+   "code": "2013021",
+   "value": "80",
+   "unit": null
+  },
+  {
+   "code": "2011501",
+   "value": "100",
+   "unit": null
+  },
+  {
+   "code": "2011007",
+   "value": "800",
+   "unit": null
+  },
+  {
+   "code": "2017002",
+   "value": "60",
+   "unit": null
+  },
+  {
+   "code": "2103010",
+   "value": "10000",
+   "unit": null
+  },
+  {
+   "code": "2101001",
+   "value": "240",
+   "unit": null
+  },
+  {
+   "code": "2101002",
+   "value": "241.5",
+   "unit": null
+  },
+  {
+   "code": "2101003",
+   "value": "242",
+   "unit": null
+  },
+  {
+   "code": "2101004",
+   "value": "243.25",
+   "unit": null
+  },
+  {
+   "code": "2101005",
+   "value": "25",
+   "unit": null
+  },
+  {
+   "code": "2101006",
+   "value": "26",
+   "unit": null
+  },
+  {
+   "code": "2101007",
+   "value": "27",
+   "unit": null
+  },
+  {
+   "code": "2101008",
+   "value": "28",
+   "unit": null
+  },
+  {
+   "code": "2202001",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2078020",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2208001",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2220001",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2220002",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2220003",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2220004",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2220018",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2220021",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2424001",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2424002",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2210001",
+   "value": "1",
+   "unit": null
+  },
+  {
+   "code": "2210002",
+   "value": "1",
+   "unit": null
+  },
+  {
+   "code": "2210003",
+   "value": "1",
+   "unit": null
+  },
+  {
+   "code": "2210004",
+   "value": "1",
+   "unit": null
+  },
+  {
+   "code": "2042082",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2041142",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2013022",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2013023",
+   "value": "1",
+   "unit": null
+  },
+  {
+   "code": "2060016",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2222001",
+   "value": "0",
+   "unit": null
+  },
+  {
+   "code": "2210032",
+   "value": "0",
+   "unit": null
+  }
+ ]
+}

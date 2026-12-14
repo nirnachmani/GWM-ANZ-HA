@@ -263,8 +263,9 @@ class GwmAnzStartVehicleSwitch(GwmAnzEntity, SwitchEntity):
         return super().available and self.remote_commands_available
 
     @property
-    def is_on(self) -> bool:
-        return vehicle_value(self.vehicle, "engine_running") is True
+    def is_on(self) -> bool | None:
+        """Return the engine status, or None (unknown) when it was not reported."""
+        return vehicle_value(self.vehicle, "engine_running")
 
     async def async_turn_on(self, **kwargs) -> None:
         vin = (self.vehicle or {}).get("encrypted_vin") or self.vin

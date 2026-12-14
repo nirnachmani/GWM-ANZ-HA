@@ -1,0 +1,2669 @@
+{
+ "alpha_off": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": null,
+   "charge_mode": null,
+   "charging_status": null,
+   "charging_active": null,
+   "charge_plug_connected": null,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": null,
+   "rear_defrost_active": null,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": null
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2102001": {
+    "value": "0",
+    "unit": null
+   },
+   "2102002": {
+    "value": "0",
+    "unit": null
+   },
+   "2102003": {
+    "value": "0",
+    "unit": null
+   },
+   "2102004": {
+    "value": "0",
+    "unit": null
+   },
+   "2102007": {
+    "value": "0",
+    "unit": null
+   },
+   "2102008": {
+    "value": "0",
+    "unit": null
+   },
+   "2102009": {
+    "value": "0",
+    "unit": null
+   },
+   "2102010": {
+    "value": "0",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2206001": {
+    "value": "0",
+    "unit": null
+   },
+   "2206002": {
+    "value": "0",
+    "unit": null
+   },
+   "2206003": {
+    "value": "0",
+    "unit": null
+   },
+   "2206004": {
+    "value": "0",
+    "unit": null
+   },
+   "2206005": {
+    "value": "0",
+    "unit": null
+   },
+   "2206040": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2210005": {
+    "value": "3",
+    "unit": null
+   },
+   "2210010": {
+    "value": "1",
+    "unit": null
+   },
+   "2210011": {
+    "value": "1",
+    "unit": null
+   },
+   "2210012": {
+    "value": "1",
+    "unit": null
+   },
+   "2210013": {
+    "value": "1",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2310001": {
+    "value": "1",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "alpha_ready_open": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": null,
+   "charge_mode": null,
+   "charging_status": null,
+   "charging_active": null,
+   "charge_plug_connected": null,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": true,
+   "locked": false,
+   "window_front_left_open": true,
+   "window_front_right_open": true,
+   "window_rear_left_open": true,
+   "window_rear_right_open": true,
+   "circulation_active": true,
+   "front_defrost_active": null,
+   "rear_defrost_active": null,
+   "engine_running": true,
+   "seat_active": true,
+   "steering_wheel_active": null
+  },
+  "climate": {
+   "mode": "on",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2102001": {
+    "value": "0",
+    "unit": null
+   },
+   "2102002": {
+    "value": "0",
+    "unit": null
+   },
+   "2102003": {
+    "value": "0",
+    "unit": null
+   },
+   "2102004": {
+    "value": "0",
+    "unit": null
+   },
+   "2102007": {
+    "value": "0",
+    "unit": null
+   },
+   "2102008": {
+    "value": "0",
+    "unit": null
+   },
+   "2102009": {
+    "value": "0",
+    "unit": null
+   },
+   "2102010": {
+    "value": "0",
+    "unit": null
+   },
+   "2206001": {
+    "value": "0",
+    "unit": null
+   },
+   "2206003": {
+    "value": "0",
+    "unit": null
+   },
+   "2206004": {
+    "value": "0",
+    "unit": null
+   },
+   "2206005": {
+    "value": "0",
+    "unit": null
+   },
+   "2206040": {
+    "value": "0",
+    "unit": null
+   },
+   "2210010": {
+    "value": "1",
+    "unit": null
+   },
+   "2210011": {
+    "value": "1",
+    "unit": null
+   },
+   "2210012": {
+    "value": "1",
+    "unit": null
+   },
+   "2210013": {
+    "value": "1",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2310001": {
+    "value": "1",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2202001": {
+    "value": "1",
+    "unit": null
+   },
+   "2208001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210001": {
+    "value": "4",
+    "unit": null
+   },
+   "2210002": {
+    "value": "4",
+    "unit": null
+   },
+   "2210003": {
+    "value": "4",
+    "unit": null
+   },
+   "2210004": {
+    "value": "4",
+    "unit": null
+   },
+   "2206002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210005": {
+    "value": "6",
+    "unit": null
+   },
+   "2220002": {
+    "value": "3",
+    "unit": null
+   },
+   "2078020": {
+    "value": "1",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "alpha_numbers": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": null,
+   "charge_mode": null,
+   "charging_status": null,
+   "charging_active": null,
+   "charge_plug_connected": null,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": true,
+   "locked": false,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": null,
+   "rear_defrost_active": null,
+   "engine_running": true,
+   "seat_active": false,
+   "steering_wheel_active": null
+  },
+  "climate": {
+   "mode": "on",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2102001": {
+    "value": "0",
+    "unit": null
+   },
+   "2102002": {
+    "value": "0",
+    "unit": null
+   },
+   "2102003": {
+    "value": "0",
+    "unit": null
+   },
+   "2102004": {
+    "value": "0",
+    "unit": null
+   },
+   "2102007": {
+    "value": "0",
+    "unit": null
+   },
+   "2102008": {
+    "value": "0",
+    "unit": null
+   },
+   "2102009": {
+    "value": "0",
+    "unit": null
+   },
+   "2102010": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2206001": {
+    "value": "0",
+    "unit": null
+   },
+   "2206002": {
+    "value": "0",
+    "unit": null
+   },
+   "2206003": {
+    "value": "0",
+    "unit": null
+   },
+   "2206004": {
+    "value": "0",
+    "unit": null
+   },
+   "2206005": {
+    "value": "0",
+    "unit": null
+   },
+   "2206040": {
+    "value": "0",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2210005": {
+    "value": "3",
+    "unit": null
+   },
+   "2210010": {
+    "value": "1",
+    "unit": null
+   },
+   "2210011": {
+    "value": "1",
+    "unit": null
+   },
+   "2210012": {
+    "value": "1",
+    "unit": null
+   },
+   "2210013": {
+    "value": "1",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2310001": {
+    "value": "1",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2208001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2202001": {
+    "value": "1",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_unplugged": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "disconnected",
+   "charging_active": false,
+   "charge_plug_connected": false,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2042082": {
+    "value": "0",
+    "unit": null
+   },
+   "2041142": {
+    "value": "0",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_plugged": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "connected",
+   "charging_active": false,
+   "charge_plug_connected": true,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2041142": {
+    "value": "0",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   },
+   "2042082": {
+    "value": "1",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_charging": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 125.0,
+   "charge_mode": "1",
+   "charging_status": "charging",
+   "charging_active": true,
+   "charge_plug_connected": true,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   },
+   "2042082": {
+    "value": "1",
+    "unit": null
+   },
+   "2041142": {
+    "value": "1",
+    "unit": null
+   },
+   "2013022": {
+    "value": "125",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_awaiting_2": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "awaiting_charging",
+   "charging_active": false,
+   "charge_plug_connected": true,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   },
+   "2042082": {
+    "value": "1",
+    "unit": null
+   },
+   "2041142": {
+    "value": "2",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_awaiting_3": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "awaiting_charging",
+   "charging_active": false,
+   "charge_plug_connected": true,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   },
+   "2042082": {
+    "value": "1",
+    "unit": null
+   },
+   "2041142": {
+    "value": "3",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_waiting_for_power": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "waiting_for_power",
+   "charging_active": false,
+   "charge_plug_connected": true,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   },
+   "2042082": {
+    "value": "1",
+    "unit": null
+   },
+   "2041142": {
+    "value": "5",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_error": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "error",
+   "charging_active": false,
+   "charge_plug_connected": true,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": false,
+   "rear_defrost_active": false,
+   "engine_running": false,
+   "seat_active": false,
+   "steering_wheel_active": false
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220018": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424001": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "0",
+    "unit": null
+   },
+   "2222001": {
+    "value": "0",
+    "unit": null
+   },
+   "2210032": {
+    "value": "0",
+    "unit": null
+   },
+   "2042082": {
+    "value": "1",
+    "unit": null
+   },
+   "2041142": {
+    "value": "6",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "tank_comfort": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": 80.0,
+   "range_km": 100.0,
+   "fuel_range_km": 800.0,
+   "fuel_amount_l": 60.0,
+   "remaining_charging_time_min": 0.0,
+   "charge_mode": "1",
+   "charging_status": "disconnected",
+   "charging_active": false,
+   "charge_plug_connected": false,
+   "odometer_km": 10000.0,
+   "tire_pressure_front_left_kpa": 240.0,
+   "tire_pressure_front_right_kpa": 241.5,
+   "tire_pressure_rear_left_kpa": 242.0,
+   "tire_pressure_rear_right_kpa": 243.25,
+   "tire_temperature_front_left_c": 25.0,
+   "tire_temperature_front_right_c": 26.0,
+   "tire_temperature_rear_left_c": 27.0,
+   "tire_temperature_rear_right_c": 28.0,
+   "ac_active": false,
+   "locked": true,
+   "window_front_left_open": false,
+   "window_front_right_open": false,
+   "window_rear_left_open": false,
+   "window_rear_right_open": false,
+   "circulation_active": false,
+   "front_defrost_active": true,
+   "rear_defrost_active": true,
+   "engine_running": true,
+   "seat_active": true,
+   "steering_wheel_active": true
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {
+   "2013021": {
+    "value": "80",
+    "unit": null
+   },
+   "2011501": {
+    "value": "100",
+    "unit": null
+   },
+   "2011007": {
+    "value": "800",
+    "unit": null
+   },
+   "2017002": {
+    "value": "60",
+    "unit": null
+   },
+   "2103010": {
+    "value": "10000",
+    "unit": null
+   },
+   "2101001": {
+    "value": "240",
+    "unit": null
+   },
+   "2101002": {
+    "value": "241.5",
+    "unit": null
+   },
+   "2101003": {
+    "value": "242",
+    "unit": null
+   },
+   "2101004": {
+    "value": "243.25",
+    "unit": null
+   },
+   "2101005": {
+    "value": "25",
+    "unit": null
+   },
+   "2101006": {
+    "value": "26",
+    "unit": null
+   },
+   "2101007": {
+    "value": "27",
+    "unit": null
+   },
+   "2101008": {
+    "value": "28",
+    "unit": null
+   },
+   "2202001": {
+    "value": "0",
+    "unit": null
+   },
+   "2078020": {
+    "value": "0",
+    "unit": null
+   },
+   "2208001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220001": {
+    "value": "0",
+    "unit": null
+   },
+   "2220002": {
+    "value": "0",
+    "unit": null
+   },
+   "2220003": {
+    "value": "0",
+    "unit": null
+   },
+   "2220004": {
+    "value": "0",
+    "unit": null
+   },
+   "2220021": {
+    "value": "0",
+    "unit": null
+   },
+   "2424002": {
+    "value": "0",
+    "unit": null
+   },
+   "2210001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210002": {
+    "value": "1",
+    "unit": null
+   },
+   "2210003": {
+    "value": "1",
+    "unit": null
+   },
+   "2210004": {
+    "value": "1",
+    "unit": null
+   },
+   "2042082": {
+    "value": "0",
+    "unit": null
+   },
+   "2041142": {
+    "value": "0",
+    "unit": null
+   },
+   "2013022": {
+    "value": "0",
+    "unit": null
+   },
+   "2013023": {
+    "value": "1",
+    "unit": null
+   },
+   "2060016": {
+    "value": "1",
+    "unit": null
+   },
+   "2222001": {
+    "value": "1",
+    "unit": null
+   },
+   "2210032": {
+    "value": "1",
+    "unit": null
+   },
+   "2424001": {
+    "value": "2",
+    "unit": null
+   },
+   "2220018": {
+    "value": "-",
+    "unit": null
+   }
+  },
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ },
+ "empty": {
+  "vin": "TESTENCRYPTEDVIN0001",
+  "encrypted_vin": "TESTENCRYPTEDVIN0001",
+  "plain_vin": "TESTVIN0000000001",
+  "name": "Test vehicle",
+  "manufacturer": "GWM",
+  "model": "Test type",
+  "serial_number": "TESTDEVICE0001",
+  "location": {
+   "latitude": -12.345678,
+   "longitude": 123.456789
+  },
+  "timestamps": {
+   "acquisition_time": "2026-09-21T14:13:20Z",
+   "update_time": "2026-09-21T14:13:25Z",
+   "last_refresh": "2026-09-21T14:15:00Z"
+  },
+  "capabilities": {
+   "remote_commands": true
+  },
+  "values": {
+   "soc": null,
+   "range_km": null,
+   "fuel_range_km": null,
+   "fuel_amount_l": null,
+   "remaining_charging_time_min": null,
+   "charge_mode": null,
+   "charging_status": null,
+   "charging_active": null,
+   "charge_plug_connected": null,
+   "odometer_km": null,
+   "tire_pressure_front_left_kpa": null,
+   "tire_pressure_front_right_kpa": null,
+   "tire_pressure_rear_left_kpa": null,
+   "tire_pressure_rear_right_kpa": null,
+   "tire_temperature_front_left_c": null,
+   "tire_temperature_front_right_c": null,
+   "tire_temperature_rear_left_c": null,
+   "tire_temperature_rear_right_c": null,
+   "ac_active": null,
+   "locked": null,
+   "window_front_left_open": null,
+   "window_front_right_open": null,
+   "window_rear_left_open": null,
+   "window_rear_right_open": null,
+   "circulation_active": null,
+   "front_defrost_active": null,
+   "rear_defrost_active": null,
+   "engine_running": null,
+   "seat_active": null,
+   "steering_wheel_active": null
+  },
+  "climate": {
+   "mode": "off",
+   "ac_temperature_c": 22.0,
+   "operation_time_minutes": 15
+  },
+  "remote_settings": {
+   "seat_heating_type": "1",
+   "seat_control_time_minutes": 5,
+   "seat_front_left": 2.0,
+   "seat_front_right": null,
+   "seat_rear_left": null,
+   "seat_rear_right": null,
+   "front_defrost_time_minutes": null,
+   "rear_defrost_time_minutes": null,
+   "steering_wheel_time_minutes": null,
+   "engine_time_minutes": 10
+  },
+  "raw_items": {},
+  "raw_vehicle": {
+   "vin": "TESTENCRYPTEDVIN0001",
+   "vinCode": "TESTVIN0000000001",
+   "modelId": "99999",
+   "modelName": "Test model",
+   "vtype": "Test type",
+   "brandName": "GWM",
+   "appShowSeriesName": "Test vehicle"
+  }
+ }
+}
